@@ -1,0 +1,6 @@
+{
+  "name": "Kajiado Milk Hub (Maziwa Alert)",
+  "description": "A mobile-first, offline-capable milk marketplace Progressive Web Application that helps pastoralist farmers, milk shop managers, and consumers coordinate milk supply and demand to reduce spoilage in Kajiado, Kenya.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
